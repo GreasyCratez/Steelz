@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "steelz",
+  "kind": "instrument",
+  "style": "physical-modeling",
+  "family": "Synth",
+  "tags": [
+    "guitar",
+    "strings",
+    "amp-sim",
+    "sequencer",
+    "chords",
+    "waveguide"
+  ],
+  "clap": [
+    "instrument",
+    "synthesizer",
+    "stereo"
+  ],
+  "vst3": "Instrument|Synth"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Steelz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "Stlz",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/steelz-arm32.so",
+  "file64": "VST/steelz-arm64.so",
+  "description": "Steel guitars, physically modelled (no samples): sixteen of them, from a hollow koa box of the 1920s over resonators, the frying pan and lap steels to consoles and a universal twelve-string pedal steel. Thirty-four tunings with their pedals and knee levers; a player that puts the bar, the feet and the picks where a chord needs them; a bar and pedals you can work by hand, and sequencers for picks, strums, pedals and chords.",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}
