@@ -12,7 +12,7 @@ import sz_contract as C  # noqa: E402
 import tunings  # noqa: E402
 from sz_contract import add, choice, col, page, params, pages, ref, toggle, whole  # noqa: E402,F401
 
-NAME, VERSION, UID = "Steelz", "0.1.0", "Stlz"
+NAME, VERSION, UID = "Steelz", "0.1.1", "Stlz"
 DESCRIPTION = (
     "Steel guitars, physically modelled (no samples): sixteen of them, from a hollow koa box of the 1920s over resonators, the "
     "frying pan and lap steels to consoles and a universal twelve-string pedal steel. Thirty-four tunings with their pedals and knee "

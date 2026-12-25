@@ -57,7 +57,7 @@ Notes are named as on the MPC (note 36 = C2, note 48 = C3).
 
 ## Status (honest)
 
-- **0.1.0, first public release** (2026-12-23). Tested on an MPC Key 61 with MPC OS 3.11. Not tried on a 64-bit (Gen2) MPC.
+- **0.1.1** (2026-12-25). Tested on an MPC Key 61 with MPC OS 3.11. Not tried on a 64-bit (Gen2) MPC.
 - The programs were written from how the engine works and levelled by measurement.
 - Tests (`tests/`): strings in tune within 1.4 cents before Drift and Sweet Thirds, every tuning and its pedals, full chords (all notes but perhaps the fifth) found in 6501 of 6528 cases, pedals bend the
   interval they say, silence after loading, every program sounds and stays in range, random use at 44.1 / 48 / 96 kHz, no memory allocation while playing.
@@ -89,6 +89,7 @@ MIT, copyright 2026 GreasyCratez. Fonts: Barlow and Titillium Web (OFL).
 
 ## Changes
 
+- **0.1.1** (2026-12-25): fixes a high whistle (a G, about 392 Hz) that could build up in the Air room while you play, and the chord list of the KEYS buttons shows its names on screen again (it was blank).
 - **0.1.0** (2026-12-23): first public release.
 
 ## Contact

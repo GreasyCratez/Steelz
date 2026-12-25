@@ -39,7 +39,7 @@ protected:
         mpc::PluginInfo i;
         i.name = "Steelz"; i.vendor = "GreasyCratez"; i.isInstrument = true;
         i.uniqueId = MPC_FOURCC('S', 't', 'l', 'z');
-        i.version = 1000;                                              // 0.1.0 = X*10000 + Y*1000 + Z*10
+        i.version = 1010;                                              // 0.1.1 = X*10000 + Y*1000 + Z*10
         i.numInputs = 0; i.numOutputs = 2; i.tailSamples = 441000;
         return i;
     }

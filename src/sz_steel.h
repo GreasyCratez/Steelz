@@ -55,6 +55,7 @@ public:
     {
         using namespace gp;
         if (i >= kShown) return false;
+        if (i == kkeymode || i == kkeychord) return false;             // added after the picture-only ones, but read on screen
         if (i >= kSound || (i >= kp1 && i <= kf13)) { out.clear(); return true; }
         char b[24];
         if (i == kposition) { if (v < 0.5f) out = "Open"; else { std::snprintf(b, sizeof b, "Fret %d", (int)(v + 0.5f)); out = b; } return true; }
